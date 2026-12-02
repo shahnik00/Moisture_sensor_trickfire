@@ -1,6 +1,6 @@
 LTspice 24.1.0 for Windows
-Circuit: C:\Users\shahn\OneDrive\Desktop\KICAD\Moisture_sensor_trickfire\LTspice testing\LCfilter.net
-Start Time: Sat Nov  7 19:15:10 2026
+Circuit: C:\Users\nikun\OneDrive\Desktop\Kicad\Projects from UDEMY\Moisture_sensor_trickfire\LTspice testing\LCfilter.net
+Start Time: Sun Nov 22 18:38:39 2026
 solver = Normal
 Maximum thread count: 12
 tnom = 27
@@ -61,10 +61,10 @@ method = trap
 .step rsoil=100 csoil=5e-10 llead=8e-08
 .step rsoil=1000 csoil=5e-10 llead=8e-08
 .step rsoil=10000 csoil=5e-10 llead=8e-08
-Total elapsed time: 21.640 seconds.
+Total elapsed time: 13.458 seconds.
 
 Files loaded:
-C:\Users\shahn\OneDrive\Desktop\KICAD\Moisture_sensor_trickfire\LTspice testing\LCfilter.net
+C:\Users\nikun\OneDrive\Desktop\Kicad\Projects from UDEMY\Moisture_sensor_trickfire\LTspice testing\LCfilter.net
 
 
 Measurement: RefPP
