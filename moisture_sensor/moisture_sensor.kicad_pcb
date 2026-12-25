@@ -10017,7 +10017,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC1G125DCKR"
+		(property "Value" "NC7SZ125P5X"
 			(at 4.7024 1.9064 0)
 			(layer "F.Fab")
 			(uuid "e628bbc7-d1f0-4e6b-82b0-f15372158eae")
